@@ -1,0 +1,28 @@
+﻿# Machine-local caches (regeneratable; not project source)
+.gradle/
+.kotlin/
+.android/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Build outputs (regeneratable)
+app/build/
+app/.cxx/
+build/
+*/build/
+*.apk
+*.aab
+
+# Local env / secrets
+.env
+.env.*
+*.jks
+*.keystore
+!debug.keystore
+
+# Machine-local temp
+.tmp/
+.opencode/
+native/llama.cpp/build/
